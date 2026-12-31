@@ -1,0 +1,20 @@
+[
+  {
+    "sequence": 1,
+    "event": "opened",
+    "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+    "digest": "a093a82af8080c66a10cf978de3812fc0e7ed95998568c4bddd5de395c984f95"
+  },
+  {
+    "sequence": 2,
+    "event": "reviewed",
+    "previous": "a093a82af8080c66a10cf978de3812fc0e7ed95998568c4bddd5de395c984f95",
+    "digest": "8960c1feb30e27434d7902b03e9abd40a503d1d6ae6dd48619e70a99f09d7f3b"
+  },
+  {
+    "sequence": 3,
+    "event": "closed",
+    "previous": "8960c1feb30e27434d7902b03e9abd40a503d1d6ae6dd48619e70a99f09d7f3b",
+    "digest": "45a6d8b8a936a98548750fed86c793f5a7e91d9403efb6df3ef4bd89bb85e039"
+  }
+]
