@@ -1,0 +1,58 @@
+[
+  {
+    "id": "r1",
+    "truth": "pass",
+    "decision": "pass",
+    "confidence": 0.98,
+    "slice": "direct"
+  },
+  {
+    "id": "r2",
+    "truth": "fail",
+    "decision": "fail",
+    "confidence": 0.91,
+    "slice": "direct"
+  },
+  {
+    "id": "r3",
+    "truth": "fail",
+    "decision": "pass",
+    "confidence": 0.9,
+    "slice": "contextual"
+  },
+  {
+    "id": "r4",
+    "truth": "pass",
+    "decision": "pass",
+    "confidence": 0.88,
+    "slice": "contextual"
+  },
+  {
+    "id": "r5",
+    "truth": "fail",
+    "decision": "fail",
+    "confidence": 0.8,
+    "slice": "direct"
+  },
+  {
+    "id": "r6",
+    "truth": "fail",
+    "decision": "pass",
+    "confidence": 0.57,
+    "slice": "contextual"
+  },
+  {
+    "id": "r7",
+    "truth": "pass",
+    "decision": "fail",
+    "confidence": 0.51,
+    "slice": "direct"
+  },
+  {
+    "id": "r8",
+    "truth": "pass",
+    "decision": "abstain",
+    "confidence": 0.95,
+    "slice": "contextual"
+  }
+]
