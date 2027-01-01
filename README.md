@@ -5,6 +5,8 @@ A growing collection of reproducible, AI-assisted learning projects in defensive
 | Project | Area | Reproduction | Status |
 |---|---|---|---|
 | [AuditSeal](projects/auditseal/) | Digital forensics / hash-chain integrity | Python standard library | 8 unit tests passed; CLI verified |
+| [RemainderLedger](projects/remainderledger/) | Financial arithmetic / bounded invariant checks | Python standard library | 7 unit tests; 2,604 cases; CLI verified |
+| [ReviewCal](projects/reviewcal/) | AI evaluator calibration / abstention | Python standard library | 8 unit tests; CLI verified |
 
 ## Existing projects and research
 
