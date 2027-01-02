@@ -1,0 +1,18 @@
+{
+  "opening": 0,
+  "closing": 1250,
+  "movements": [
+    {
+      "event_id": "e1",
+      "delta": 1000
+    },
+    {
+      "event_id": "other",
+      "delta": 600
+    },
+    {
+      "event_id": "e5",
+      "delta": -350
+    }
+  ]
+}
