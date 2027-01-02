@@ -1,0 +1,32 @@
+{
+  "schema": "rubric/v1",
+  "version": "v2",
+  "threshold": 6,
+  "criteria": [
+    {
+      "id": "approval",
+      "kind": "mandatory",
+      "weight": 0
+    },
+    {
+      "id": "receipt",
+      "kind": "mandatory",
+      "weight": 0
+    },
+    {
+      "id": "artifact",
+      "kind": "weighted",
+      "weight": 3
+    },
+    {
+      "id": "traceability",
+      "kind": "weighted",
+      "weight": 2
+    },
+    {
+      "id": "format",
+      "kind": "weighted",
+      "weight": 1
+    }
+  ]
+}
