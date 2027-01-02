@@ -1,0 +1,66 @@
+[
+  {
+    "seq": 1,
+    "id": "e1",
+    "kind": "fund",
+    "party": "A",
+    "amount": 1000,
+    "order": "-"
+  },
+  {
+    "seq": 2,
+    "id": "e2",
+    "kind": "fund",
+    "party": "B",
+    "amount": 600,
+    "order": "-"
+  },
+  {
+    "seq": 3,
+    "id": "e3",
+    "kind": "reserve",
+    "party": "A",
+    "amount": 350,
+    "order": "o1"
+  },
+  {
+    "seq": 4,
+    "id": "e4",
+    "kind": "reserve",
+    "party": "B",
+    "amount": 200,
+    "order": "o2"
+  },
+  {
+    "seq": 5,
+    "id": "e5",
+    "kind": "settle",
+    "party": "A",
+    "amount": 350,
+    "order": "o1"
+  },
+  {
+    "seq": 5,
+    "id": "e5",
+    "kind": "settle",
+    "party": "A",
+    "amount": 350,
+    "order": "o1"
+  },
+  {
+    "seq": 6,
+    "id": "e6",
+    "kind": "release",
+    "party": "B",
+    "amount": 200,
+    "order": "o2"
+  },
+  {
+    "seq": 7,
+    "id": "e7",
+    "kind": "reserve",
+    "party": "A",
+    "amount": 125,
+    "order": "o3"
+  }
+]
