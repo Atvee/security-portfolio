@@ -1,0 +1,36 @@
+{
+  "schema": "record/v1",
+  "workflow": "synthetic-17",
+  "evidence": [
+    {
+      "criterion": "approval",
+      "workflow": "synthetic-17",
+      "source": "fixture:approval",
+      "observation": "pass"
+    },
+    {
+      "criterion": "receipt",
+      "workflow": "synthetic-17",
+      "source": "fixture:receipt",
+      "observation": "fail"
+    },
+    {
+      "criterion": "artifact",
+      "workflow": "synthetic-17",
+      "source": "fixture:artifact",
+      "observation": "pass"
+    },
+    {
+      "criterion": "traceability",
+      "workflow": "synthetic-17",
+      "source": "fixture:traceability",
+      "observation": "pass"
+    },
+    {
+      "criterion": "format",
+      "workflow": "synthetic-17",
+      "source": "fixture:format",
+      "observation": "fail"
+    }
+  ]
+}
